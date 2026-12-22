@@ -4,8 +4,6 @@ Software engineer with experience building distributed systems, REST APIs and de
 
 Currently building:
 - [Basis](https://github.com/akshaysoftware/basis) - a modern, open-source programming language for quantum software.
-- [cambio](https://github.com/akshaysoftware/cambio) - a web game based on the card game Cambio, so that I can play with my friends across the world who I met travelling!
-
 
 Links:
 - Website: https://akshaysoftware.github.io
